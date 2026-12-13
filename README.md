@@ -24,7 +24,7 @@ We paired whole-cell single-cell RNA sequencing (scRNA-seq) with 10x Genomics Xe
 
 ---
 
-## Repository Layout and Manuscript Mapping
+## Repository Layout
 
 ```text
 .
